@@ -12,19 +12,19 @@ function Sidenav(){
         <nav className='mt-10 mb-5 px-5 flex flex-col gap-2 text-purple-500 font-[Asimovian] text-[1.3vw]'>
             <h1 className='mb-4   text-yellow-200'> New Feed</h1>
             <hr  className='w-full text-zinc-600 mb-5'/>
-           <Link  className='hover:bg-green-100 rounded-md p-3 hover:text-red-300 duration-500'>
+           <Link to="/Trending" className='hover:bg-green-100 rounded-md p-3 hover:text-red-300 duration-500'>
            <i className=" mr-2  ri-bard-line"></i>
            Trending</Link>
-           <Link className='hover:bg-green-100 rounded-md p-3 hover:text-red-300 duration-500 '>
+           <Link to="/Popular" className='hover:bg-green-100 rounded-md p-3 hover:text-red-300 duration-500 '>
            <i className=" mr-2 ri-fire-line"></i>
            Popular</Link>
-           <Link  className='hover:bg-green-100 rounded-md p-3 hover:text-red-900 duration-500'>
+           <Link to="/Movies" className='hover:bg-green-100 rounded-md p-3 hover:text-red-900 duration-500'>
            <i className=" mr-2 ri-film-line"></i>
            Movies</Link>
-           <Link  className='hover:bg-green-100 rounded-md p-3 hover:text-red-900 duration-500'>
+           <Link to="/Tvshow" className='hover:bg-green-100 rounded-md p-3 hover:text-red-900 duration-500'>
            <i className=" mr-2 ri-tv-2-fill"></i>
            Tv Show</Link>
-           <Link  className='hover:bg-green-100 rounded-md p-3 hover:text-red-900 duration-500'>
+           <Link to="people"  className='hover:bg-green-100 rounded-md p-3 hover:text-red-900 duration-500'>
            <i className=" mr-2 ri-team-line"></i>
            People</Link>
            

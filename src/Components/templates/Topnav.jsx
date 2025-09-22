@@ -21,22 +21,25 @@ function Topnav() {
         getSearch();
     }, [query]);
   return (
-    <div className='w-full h-[10vh] flex relative justify-center items-center'>
-        <i className="ri-search-line  text-zinc-200 text-3xl"></i>
+  <div className='w-full h-[8vh]  relative flex justify-start items-center'>
+        <i className="ri-search-line ml-[20vw] text-zinc-200 text-3xl"></i>
         <input onChange={(e)=> setquery(e.target.value)} 
         value={query}
-        className='w-[30vw]  uppercase text-red-500 bg-neutral-200 rounded-md p-3 outline-none border-none' 
+  className='w-[30vw] uppercase text-red-500 bg-neutral-200 rounded-md p-1 outline-none border-none' 
         type="text" 
         placeholder='serach '
          />
-        <i className="ri-close-fill"></i>
-      <div className='w-[50%] max-h-[50vh]   overflow-y-auto hover:bg-zinc-300  duration-300 bg-neutral-200  absolute top-[100%] '>
+        <i onClick={()=>setquery("")} 
+        className="ri-close-fill text-white" ></i>
+  <div className='w-[50%] max-h-[50vh]  overflow-y-auto z-auto ml-[15vw] hover:bg-zinc-300 duration-300 bg-neutral-200 absolute top-[100%]'>
         {searches.map((s,idx)=>(
-            <Link key={idx} className='  w-[100%] p-10 flex justify-start items-center border-b-[2px] border-zinc-100'>
-    <img  className='w-[10vw] h-[10vh]  mr-3 object-covered rounded-md'
-    src={`https://image.tmdb.org/t/p/original${s.backdrop_path || s.profile_path}`} alt="" />
-    <span className='font-semibold' >{s.name || s.title}</span>
-    </Link>
+            <Link key={idx} className='w-full p-2 flex justify-start items-center border-b-2 border-zinc-100'>
+              <img 
+              className='w-[8vw] h-[8vh] mr-2 object-cover rounded-md'
+                src={`https://image.tmdb.org/t/p/original${s.backdrop_path ||s.poster_path}`} 
+                alt="" />
+              <span className='font-semibold leading-none '>{s.name || s.title}</span>
+            </Link>
         ))}
   
       </div>
