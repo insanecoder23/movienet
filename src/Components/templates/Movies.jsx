@@ -16,7 +16,7 @@ function Movies() {
     async function getMovie(){
   try {
   let { data } = await axios.get(`/movie/${category}?page=${page}`);
-   
+  //  console.log(data.results[2])
     if (data.results.length > 0) {
       setmovie((prevState) => [...prevState, ...data.results]);
       setpage(page + 1);

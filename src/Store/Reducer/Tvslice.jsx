@@ -3,16 +3,16 @@ export const Tvslice = createSlice({
   name: 'tv',
    initialState: {
     info: null
-  },
+    },
    reducers: {
-        loadTv:(state,action)=>{
+        loadtv:(state,action)=>{
             state.info= action.payload;
         },
-        removeTv:(state,action)=>{
+        removetv:(state,action)=>{
             state.info=null;
         }
    },
 });
-export const { loadTv ,removeTv } = Tvslice.actions
+export const { loadtv ,removetv } = Tvslice.actions
 
 export default Tvslice.reducer

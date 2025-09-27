@@ -10,7 +10,7 @@ function Topnav() {
   async function getSearch(){
         try {
        let {data}=await axios.get(`/search/multi?query=${query}`)
-            console.log(data.results)
+             
             setsearches(data.results)
         } catch (error){
         console.log(error)
@@ -33,7 +33,7 @@ function Topnav() {
         className="ri-close-fill text-white" ></i>
   <div className='w-[50%] max-h-[50vh]  overflow-y-auto z-auto ml-[15vw] hover:bg-zinc-300 duration-300 bg-neutral-200 absolute top-[100%]'>
         {searches.map((s,idx)=>(
-            <Link key={idx} className='w-full p-2 flex justify-start items-center border-b-2 border-zinc-100'>
+            <Link key={{idx}} className='w-full p-2 flex justify-start items-center border-b-2 border-zinc-100'>
               <img 
               className='w-[8vw] h-[8vh] mr-2 object-cover rounded-md'
                 src={`https://image.tmdb.org/t/p/original${s.backdrop_path ||s.poster_path}`} 
