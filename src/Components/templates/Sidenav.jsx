@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 function Sidenav(){
   return (
-<div className='w-[20%] h-full  p-5  border-r-[2px] border-zinc-600'>
+<div className='w-[20%] h-full  p-5 bg-transparent border-r-[2px] border-zinc-600'>
         <h1 className='text-white'>
         <i className="text-5xl text-blue-200 ri-tv-fill mr-3"></i>
         <span className='text-2xl  font-[satoshi]' >THE PLATFORM</span>

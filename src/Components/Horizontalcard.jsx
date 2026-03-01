@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 function Horizontalcard({data}) {
   return  (
-    <div className='w-full h-[40vh] p-5'>
+    <div className='w-full h-[40vh]  p-5'>
       <div className='w-[100%] overflow-y-hidden flex'>
          {data.map((d,i)=>(
           

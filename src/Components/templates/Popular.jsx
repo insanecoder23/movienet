@@ -36,11 +36,11 @@ function Popular() {
   }
 useEffect(()=>{
     refreshHandler();
-    // getpopular()   ;
+  
 }, [category])
   return (
      <div className='w-screen h-screen '>
-    <div   className='w-full mb-10  flex items-center justify-center '>
+    <div className='w-full mb-10  flex items-center justify-center '>
         <i onClick={()=>Navigate(-1)}
          class="ri-arrow-left-line text-white text-4xl hover:text-[#6556CD] " >
          </i>
